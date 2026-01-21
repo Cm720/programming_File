@@ -1,0 +1,13 @@
+#include<stdio.h>
+#include<conio.>
+void main ();
+{
+    int a, b, c ;
+    printf("enter the number");
+    scanf("%d", &a);
+    printf("enter the num..");
+    scanf("%d", &b);
+    printf("enter the num..");
+    scanf("%d",&c);
+    printf("largest value %d",c);
+}

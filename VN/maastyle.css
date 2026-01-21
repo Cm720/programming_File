@@ -1,0 +1,210 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f9fa;
+    color: #212529;
+}
+
+.bigcontainer {
+    max-width: 1200px;
+    margin: 20px auto;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    padding: 30px 40px;
+    border-radius: 8px;
+}
+
+header {
+    margin-bottom: 30px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    background-color: #003366;
+    color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.gstin, .tax {
+    align-self: center;
+}
+
+.tax {
+    font-size: 18px;
+    
+}
+
+.number {
+    display: flex;
+    text-align: center;
+    margin-top: 20px;
+    color: #003366;
+}
+
+.number h3 {
+    margin: 5px 400px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.tempnumber h5 {
+    text-align: center;
+    font-style: italic;
+    color: #555555;
+    margin: 10px 0 20px 0;
+}
+
+.info h5 {
+    font-weight: 600;
+    color: #333;
+}
+
+.small-container {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.id {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    margin-left: 60px;
+    padding: 6px 10px;
+    border-radius: 1px;
+    width: 220px;
+}
+
+.namedetals h4 {
+    margin: 8px 0;
+    font-weight: 600;
+    font-size: 16px;
+    color: #003366;
+}
+
+.namedetals input,
+.address input {
+    margin-left: 10px;
+    padding: 6px 10px;
+    border: 1.5px solid #cccccc;
+    border-radius: 5px;
+    font-size: 14px;
+    width: 220px;
+    transition: border-color 0.3s ease;
+}
+
+.namedetals input:focus,
+.address input:focus {
+    border-color: #0056b3;
+    outline: none;
+}
+
+.address {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    font-weight: 600;
+    color: #003366;
+    font-size: 16px;
+}
+
+.address .dub {
+    display: flex;
+    flex-direction: column;
+}
+
+.address .dub input {
+    width: 150px;
+    margin-top: 5px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+table, th, td {
+    border: 1.5px solid #506274;
+}
+
+th, td {
+    padding: 1px 5px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+th {
+    background-color: #38536e;
+    color: #ffffff;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f1f7fc;
+}
+
+input[type="text"], 
+input[type="number"], 
+input[type="date"] {
+    width: 100%;
+    padding: 6px 8px;
+    border: 1.3px solid #cccccc;
+    border-radius: 4px;
+    font-size: 14px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+input[type="date"]:focus {
+    border-color: #0056b3;
+    outline: none;
+}
+
+tfoot td {
+    font-weight: 700;
+    font-size: 16px;
+    background-color: #eeefe9;
+}
+
+@media (max-width: 900px) {
+    .small-container {
+        flex-direction: column;
+    }
+
+    .namedetals input,
+    .address input {
+        width: 100%;
+    }
+
+    .address {
+        justify-content: flex-start;
+        gap: 10px;
+    }
+
+    table, th, td {
+        font-size: 12px;
+    }
+}
+
+textarea {
+    border: none;
+    background-color: transparent;
+    padding: 8px ;
+    font-size: 14px;
+    color: #53575b;
+    resize: vertical;
+}

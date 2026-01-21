@@ -1,0 +1,95 @@
+#include<stdio.h>
+#include<conio.h>
+void main()
+{
+int math,english,physics,chemistry,hindi,total=0;
+float per;
+clrscr();
+printf("enter  marks of the math");
+scanf("%d",&math);
+printf("enter the marks of english");
+scanf("%d",&english);
+printf("enter the marks of physics");
+scanf("%d",&physics);
+printf("enter the marks of chemistry");
+scanf("%d",&chemistry);
+printf("enter the marks of hindi");
+scanf("%d",&hindi);
+
+   if(math>30)
+	 {
+	   if(english>30)
+		{
+		   if(physics>30)
+				  {
+				   if(chemistry>30)
+						 {
+						   if(hindi>30)
+						   {
+							   total= math+english+physics+chemistry+hindi;
+							   printf("total marks %d\n",total);
+							   per= total/5;
+								printf("obtent per %f",per);
+								if(per>90)
+								{
+								  printf("1st division");
+								   scanf("%d",&per);
+
+								  }
+									else if(per>70)
+									{
+									printf("enter the 2nd");
+									printf("%d",per);
+									  }
+									 else if (per>60)
+									  {
+									   printf("enter the 3rd");
+									   printf("%d",per);
+										 }
+
+	 }
+	 else
+	 {
+	 total= math+chemistry+physics+english+hindi;
+	  printf(" enter the fail");
+	  printf("math %d, hindi %d,english %d,chemistry %d,physics %d",math,english,hindi,physics,chemistry);
+	  }
+		 }
+	 else
+	 {
+	 printf("enter the fail");
+	  printf("math %d, hindi %d,english %d,chemistry %d,physics %d",math,english,hindi,physics,chemistry);
+
+	   }
+	   }
+
+	 else
+	 {
+	 printf("enter the fail");
+	  printf("math %d, hindi %d,english %d,chemistry %d,physics %d",math,english,hindi,physics,chemistry);
+	  }
+	   }
+	  else
+	  {
+	  printf("emter the fail");
+	   printf("math %d, hindi %d,english %d,chemistry %d,physics %d",math,english,hindi,physics,chemistry);
+	   }
+	 }
+	 else
+	 {
+	  printf("total marks %d\n",total);
+
+	 printf("enter the fail");
+	  printf("math %d, hindi %d,english %d,chemistry %d,physics %d",math,english,hindi,physics,chemistry);
+	  }
+
+	 getch();
+
+	 }
+
+
+
+
+
+
+

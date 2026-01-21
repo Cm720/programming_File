@@ -1,0 +1,43 @@
+
+#include <stdio.h>
+#include <conio.h>
+void main()
+{
+int math,english, physics, chemistry,biology,total=0;
+float per;
+clrscr();
+printf("enter student's  marks of math");
+scanf("%d",&math);
+printf("enter student's marks of english");
+scanf("%d",&english);
+printf("enter student's marks of physics");
+scanf("%d",&physics);
+printf("enter student'marks of chemistry");
+scanf("%d",&chemistry);
+printf("enter student's marks of biology");
+scanf("%d", &biology);
+total=(math+english+physics+chemistry+biology);
+ per=total/5;
+if(english>30)
+{
+if(physics>30)
+{
+if(chemistry>30)
+{
+if(biology>30)
+{
+if(math>30)
+
+total = math+english+chemistry+physics+biology;
+printf("total marks %d\n",total);
+
+per=total/5;
+printf("obtent per %f",per);
+}
+}
+}
+
+}
+getch();
+
+}

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Odd-Even Check</title>
+</head>
+<body>
+    <h2>Odd Even</h2>
+    <input type="number" id="num" placeholder="Enter Number">
+    <button onclick="checknum()">Check</button>
+    <p id="result"></p>
+
+    <script>
+        // Function to check if number is odd or even
+        function checknum() {
+            let n = document.getElementById("num").value;
+            if (n % 2 == 0) {
+                document.getElementById("result").innerText = n + " is Even";
+            } else {
+                document.getElementById("result").innerText = n + " is Odd";
+            }
+        }
+    </script>
+</body>
+</html>

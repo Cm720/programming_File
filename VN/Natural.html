@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Neural Glass – Demo</title>
+  <style>
+    /* RESET & GLOBAL STYLES */
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #2e004f, #550c8e, #1a0033);
+      color: #fff;
+      font-family: Arial, sans-serif;
+      line-height: 1.5;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem 0;
+    }
+
+    h1, h2, h3 {
+      margin-bottom: 1rem;
+    }
+
+    /* GLASS CARD STYLE */
+    .glass {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 12px;
+      padding: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    /* HERO SECTION */
+    .hero {
+      text-align: center;
+      padding: 6rem 0 4rem;
+    }
+    .hero .buttons a {
+      display: inline-block;
+      margin: 0.5rem 1rem;
+      padding: 0.75rem 2rem;
+      border: 1px solid #9b59b6;
+      border-radius: 8px;
+      color: #9b59b6;
+      transition: background 0.3s, color 0.3s;
+    }
+    .hero .buttons a:hover {
+      background: #9b59b6;
+      color: #fff;
+    }
+
+    /* SECTION HEADINGS */
+    .section-title {
+      margin: 3rem 0 2rem;
+      text-align: center;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #8ef;
+    }
+
+    /* CARDS GRID */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+    }
+
+    /* TIMELINE (simple vertical) */
+    .timeline {
+      position: relative;
+      padding-left: 2rem;
+      border-left: 2px solid rgba(255,255,255,0.2);
+      margin: 2rem 0;
+    }
+    .timeline .event {
+      position: relative;
+      margin-bottom: 2rem;
+      padding-left: 1rem;
+    }
+    .timeline .event::before {
+      content: '';
+      position: absolute;
+      left: -11px;
+      top: 0;
+      width: 20px;
+      height: 20px;
+      background: #9b59b6;
+      border-radius: 50%;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero container">
+    <h1>Neural Interface</h1>
+    <p>Welcome to the future</p>
+    <div class="buttons">
+      <a href="#">Initialize Neural Link</a>
+      <a href="#">Explore Matrix</a>
+    </div>
+  </header>
+
+  <section class="container">
+    <h2 class="section-title">Quantum Capabilities</h2>
+    <div class="cards">
+      <div class="glass">
+        <h3>Neural Processing</h3>
+        <p>Advanced AI-driven computations for next-gen experiences.</p>
+      </div>
+      <div class="glass">
+        <h3>Quantum Speed</h3>
+        <p>Blazing fast performance across all modules.</p>
+      </div>
+      <div class="glass">
+        <h3>Security Protocol</h3>
+        <p>State-of-the-art encryption and safety layers.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="container">
+    <h2 class="section-title">Evolution Timeline</h2>
+    <div class="timeline">
+      <div class="event">
+        <h3>2024 — Genesis Protocol</h3>
+        <p>NeuralGlass is born with futuristic cyberpunk aesthetics.</p>
+      </div>
+      <div class="event">
+        <h3>2025 — Matrix Integration</h3>
+        <p>Full HTML/CSS/JS support with smooth animations and interactive UI.</p>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

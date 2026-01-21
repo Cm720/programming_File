@@ -1,0 +1,12 @@
+#include<stdio.h>
+#include<conio.h>
+#include<math.h>
+void main()
+{
+  float p,pow,r,n,t,ci;
+  printf("enter the number");
+  scanf("%f%f%f%f%f",&p,&pow,&r,&n,&t);
+  ci=(1+r/100);
+  printf("ci=%f\n",ci);
+  getch();
+}

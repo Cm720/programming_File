@@ -1,0 +1,56 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <time.h>
+
+int main()
+{
+    char *choices[] = {"rock", "paper", "scissors"};
+
+    printf("Welcome to rock, paper, scissors game.\n");
+
+    char user_choice[10];
+    printf("Enter rock, paper, scissors: ");
+    scanf("%s", user_choice);
+
+    int valid_choice = 0;
+    for (int i = 0; i < 3; ++i)
+    {
+        if (strcmp(user_choice, choices[i]) == 0)
+        {
+            valid_choice = 1;
+            break;
+        }
+    }
+
+    if (!valid_choice)
+    {
+        printf("Invalid choice. Please enter rock, paper, or scissors.\n");
+    }
+    else
+    {
+        srand(time(NULL));
+        int computer_index = rand() % 3;
+        char *computer_choice = choices[computer_index];
+
+        printf("\nYou chose %s\n", user_choice);
+        printf("Computer chose %s\n", computer_choice);
+
+        if (strcmp(user_choice, computer_choice) == 0)
+        {
+            printf("It's a tie.\n");
+        }
+        else if ((strcmp(user_choice, "rock") == 0 && strcmp(computer_choice, "scissors") == 0) ||
+                 (strcmp(user_choice, "paper") == 0 && strcmp(computer_choice, "rock") == 0) ||
+                 (strcmp(user_choice, "scissors") == 0 && strcmp(computer_choice, "paper") == 0))
+        {
+            printf("You win.\n");
+        }
+        else
+        {
+            printf("You lose.\n");
+        }
+    }
+
+    return 0;
+}
